@@ -1,137 +1,71 @@
-<div align="center">
-
-<img src="assets/readme/hero.gif" width="1200" alt="TEMP MAIL STUDIO: an open inbox receiving a verification-code card" />
-
-**[English](README.md) · [فارسی](README.fa.md)**
-
-</div>
-
 <div dir="rtl">
 
-# 📬 TEMP MAIL STUDIO
+<!-- PIMX README · email-generator · generated, ink-night theme -->
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/email-generator"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="TEMP MAIL STUDIO: ایمیل موقت از دل ترمینال؛ صندوق‌ها هم‌زمان پایش می‌شن و کد تأیید خودش بیرون کشیده می‌شه."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/email-generator"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-ابزار ترمینال برای ساخت صندوق موقت با temp-mail.io، پایش پیام با نخ پس‌زمینه و استخراج کدهای احتمالی تأیید.
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="نقشه‌ی این صندوق"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/email-generator) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [بنر ثابت](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="یک استودیوی ایمیل در یک فایل"/></p>
 
-| نمای کلی | جزئیات |
-|:---|:---|
-| 📬 تجربه | ابزار صندوق ایمیل در ترمینال |
-| 🧰 فناوری | `requests>=2.32.3,<3` |
-| 🌐 زبان راهنما | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/03-term.fa.svg" width="100%" alt="منویی که باهاش شروع می‌شه"/></p>
 
-[✨ امکانات](#امکانات) · [🚀 شروع کار](#شروع-کار) · [⚙️ تنظیمات](#تنظیمات) · [🌍 استقرار](#استقرار)
+<p align="center"><img src="assets/pimx-readme/04-usecases.fa.svg" width="100%" alt="وقتی یه صندوق یک‌بارمصرف به کار میاد"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/05-pipeline.fa.svg" width="100%" alt="از صندوق تازه تا کد"/></p>
 
-<a id="امکانات"></a>
+<p align="center"><img src="assets/pimx-readme/06-features.fa.svg" width="100%" alt="کد چطور پیدا می‌شه"/></p>
 
-## ✨ امکانات
+<p align="center"><img src="assets/pimx-readme/07-spotlight.fa.svg" width="100%" alt="یک شنونده برای هر صندوق"/></p>
 
-| بخش | قابلیت موجود |
-|:---|:---|
-| 👤 حساب‌ها | ساخت گروهی حساب ایمیل موقت |
-| ⚡ روند کار | پایش چندنخی صندوق و تشخیص پیام تکراری |
-| 🌐 تجربه کاربری | الگوهای کد تأیید انگلیسی و فارسی |
-| 👤 حساب‌ها | ذخیره حساب در JSON محلی و لاگ زمان‌دار |
+<p align="center"><img src="assets/pimx-readme/08-spotlight.fa.svg" width="100%" alt="هیچ ایمیلی دوبار نمیاد"/></p>
 
-<a id="پشته-فنی"></a>
+<p align="center"><img src="assets/pimx-readme/09-numbers.fa.svg" width="100%" alt="عددهای داخل کد"/></p>
 
-## 🧰 پشته فنی
+<p align="center"><img src="assets/pimx-readme/10-privacy.fa.svg" width="100%" alt="محلی نگهش دار، خصوصی نگهش دار"/></p>
 
-| ابزار | نسخه یا منبع |
-|---|---|
-| requests>=2.32.3,<3 | `requirements.txt` |
+<a id="quick-start"></a>
 
-<a id="شروع-کار"></a>
-
-## 🚀 شروع کار
-
-Python 3 و محیط دسکتاپ برای پروژه‌های Tkinter/Turtle؛ Tkinter از اجزای نصب Python است و با pip نصب نمی‌شود. برای وابستگی‌های قدیمی از نسخه Python سازگار استفاده کنید.
+<p align="center"><img src="assets/pimx-readme/11-quick.fa.svg" width="100%" alt="شروع سریع"/></p>
 
 <div dir="ltr">
 
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/email-generator.git
 cd email-generator
-
 python -m venv .venv
-# Windows: .venv\Scripts\Activate.ps1; macOS/Linux: source .venv/bin/activate
+# Windows: .venv\Scripts\Activate.ps1 · macOS/Linux: source .venv/bin/activate
 python -m pip install -r requirements.txt
 python temp_email_generator.py
 ```
 
 </div>
 
-<a id="تنظیمات"></a>
+<p align="center"><img src="assets/pimx-readme/12-tree.fa.svg" width="100%" alt="هرچی داخل جعبه‌ست"/></p>
 
-## ⚙️ تنظیمات
+<p align="center"><img src="assets/pimx-readme/13-limits.fa.svg" width="100%" alt="جاهایی که ممکنه کم بیاره"/></p>
 
-فایل محیط استاندارد تعریف نشده است. برای تمرین‌های مستقل تنظیم خارجی لازم نیست؛ اگر در کد ثابت‌های سرویس یا مسیر وجود دارد، آن‌ها را پیش از اجرا بررسی کنید.
+<p align="center"><img src="assets/pimx-readme/14-faq.fa.svg" width="100%" alt="قبل از اجرا"/></p>
 
-<a id="استفاده"></a>
+<p align="center"><img src="assets/pimx-readme/15-related.fa.svg" width="100%" alt="ابزارهای دیگه‌ی PIMX"/></p>
 
-## 🎯 استفاده
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_BOT"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX PASS BOT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VEIL"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="PIMX VEIL"/></a>
+</p>
 
-temp_email_generator.py را اجرا و از منوی ترمینال برای ساخت صندوق یا پایش حساب ذخیره‌شده استفاده کنید. توکن حساب در saved_emails_io.json محلی ذخیره می‌شود و باید خصوصی بماند.
+<p align="center"><img src="assets/pimx-readme/16-credits.fa.svg" width="100%" alt="اعتبار و مجوز"/></p>
 
-<a id="ساختار-پروژه"></a>
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-## 🗂️ ساختار پروژه
-
-| مسیر | نقش |
-|---|---|
-| [`assets/`](assets/) | فایل برند، رسانه و README |
-| [`temp_email_generator.py`](temp_email_generator.py) | فایل ورودی یا تنظیم پروژه |
-
-<a id="فرمان‌ها-و-بررسی"></a>
-
-## 🧪 فرمان‌ها و بررسی
-
-فرمان آزمون خودکار در manifest تعریف نشده است. اجرای محلی و بررسی رفتار نمونه را انجام دهید.
-
-<a id="استقرار"></a>
-
-## 🌍 استقرار
-
-ربات را با فرایند پایدار، اسرار محیطی و فضای ذخیره خصوصی میزبانی کنید. تنها یک نمونه polling اجرا کنید. تنظیم شبکه و نسخه وابستگی را روی هاست بررسی کنید.
-
-<a id="محدودیت‌ها"></a>
-
-## 📌 محدودیت‌ها
-
-کد از مسیر داخلی سرویس استفاده می‌کند که ممکن است بدون اطلاع تغییر کند. دریافت ایمیل و استخراج کد قطعی نیست. فایل حساب و لاگ از Git کنار گذاشته شده‌اند.
-
-<a id="رفع-مشکل"></a>
-
-## 🛠️ رفع مشکل
-
-- پکیج غایب: وابستگی را با مدیر پکیج پروژه نصب کنید.
-- خطای API یا شبکه: آدرس، سرویس و اتصال میزبانی را بررسی کنید.
-- فایل قدیمی: در صورت وجود اسکریپت ساخت، build و کش مرورگر را تازه کنید.
-
-<a id="مشارکت"></a>
-
-## 🤝 مشارکت
-
-برای تغییر، شاخه مستقل بسازید، رفتار فعلی را بررسی کنید و توضیح روشن همراه تغییر بفرستید. اطلاعات خصوصی، خروجی build و دیتابیس محلی را commit نکنید.
-
-<a id="مجوز"></a>
-
-## 📄 مجوز
-
-فایل مجوز در این نسخه موجود نیست. نمایش عمومی کد به‌تنهایی مجوز استفاده مجدد نیست؛ برای شرایط استفاده با مالک مخزن هماهنگ کنید.
-
----
-
-ساخته‌شده در مجموعه **PIMX** · مستندات فارسی و انگلیسی.
-
----
-
-<div align="center">
-
-📬 **TEMP MAIL STUDIO** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
 </div>

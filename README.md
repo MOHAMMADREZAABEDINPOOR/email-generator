@@ -1,129 +1,63 @@
-<div align="center">
+<!-- PIMX README · email-generator · generated, ink-night theme -->
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/email-generator"><img src="assets/pimx-readme/hero.svg" width="100%" alt="TEMP MAIL STUDIO: Temporary inboxes from the terminal, watched in threads, codes pulled out for you."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/email-generator"><img src="assets/pimx-readme/btn-x0.svg" height="52" alt="SOURCE"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
 
-<img src="assets/readme/hero.gif" width="1200" alt="TEMP MAIL STUDIO: an open inbox receiving a verification-code card" />
+<p align="center"><img src="assets/pimx-readme/01-toc.svg" width="100%" alt="the map of this inbox"/></p>
 
-**[English](README.md) · [فارسی](README.fa.md)**
+<p align="center"><img src="assets/pimx-readme/02-story.svg" width="100%" alt="a single-file inbox studio"/></p>
 
-</div>
+<p align="center"><img src="assets/pimx-readme/03-term.svg" width="100%" alt="the menu it opens with"/></p>
 
-# 📬 TEMP MAIL STUDIO
+<p align="center"><img src="assets/pimx-readme/04-usecases.svg" width="100%" alt="when a throwaway inbox helps"/></p>
 
-A terminal tool for creating temporary inboxes through temp-mail.io, monitoring messages with background threads and extracting likely verification codes.
+<p align="center"><img src="assets/pimx-readme/05-pipeline.svg" width="100%" alt="from new inbox to code"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/email-generator) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [Static artwork](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/06-features.svg" width="100%" alt="how a code gets found"/></p>
 
-| At a glance | Details |
-|:---|:---|
-| 📬 Experience | Terminal inbox utility |
-| 🧰 Built with | `requests>=2.32.3,<3` |
-| 🌐 Documentation | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/07-spotlight.svg" width="100%" alt="one listener per inbox"/></p>
 
-[✨ Features](#features) · [🚀 Getting started](#getting-started) · [⚙️ Configuration](#configuration) · [🌍 Deployment](#deployment)
+<p align="center"><img src="assets/pimx-readme/08-spotlight.svg" width="100%" alt="never the same email twice"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/09-numbers.svg" width="100%" alt="the constants in the code"/></p>
 
-<a id="features"></a>
+<p align="center"><img src="assets/pimx-readme/10-privacy.svg" width="100%" alt="keep it local, keep it private"/></p>
 
-## ✨ Features
+<a id="quick-start"></a>
 
-| Area | Included capability |
-|:---|:---|
-| 👤 Accounts | Batch creation of temporary email accounts |
-| ⚡ Workflow | Threaded inbox monitoring and duplicate-message tracking |
-| 🌐 Experience | English/Persian verification-code patterns |
-| 👤 Accounts | Local JSON account persistence and timestamped logs |
+<p align="center"><img src="assets/pimx-readme/11-quick.svg" width="100%" alt="quick start"/></p>
 
-<a id="stack"></a>
-
-## 🧰 Stack
-
-| Tool | Version / source |
-|---|---|
-| requests>=2.32.3,<3 | `requirements.txt` |
-
-<a id="getting-started"></a>
-
-## 🚀 Getting started
-
-Python 3; a desktop/Tk installation for Tkinter or turtle examples. Tkinter is provided by the Python installation, not pip. Legacy dependencies may need a compatible Python version.
-
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/email-generator.git
 cd email-generator
-
 python -m venv .venv
-# Windows: .venv\Scripts\Activate.ps1; macOS/Linux: source .venv/bin/activate
+# Windows: .venv\Scripts\Activate.ps1 · macOS/Linux: source .venv/bin/activate
 python -m pip install -r requirements.txt
 python temp_email_generator.py
 ```
 
-<a id="configuration"></a>
+<p align="center"><img src="assets/pimx-readme/12-tree.svg" width="100%" alt="everything in the box"/></p>
 
-## ⚙️ Configuration
+<p align="center"><img src="assets/pimx-readme/13-limits.svg" width="100%" alt="where it can let you down"/></p>
 
-No standard environment template is defined. Standalone exercises need no external configuration; inspect any service constants or paths in the source before running.
+<p align="center"><img src="assets/pimx-readme/14-faq.svg" width="100%" alt="before you run it"/></p>
 
-<a id="usage"></a>
+<p align="center"><img src="assets/pimx-readme/15-related.svg" width="100%" alt="more PIMX tooling"/></p>
 
-## 🎯 Usage
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_BOT"><img src="assets/pimx-readme/btn-rel0.svg" height="46" alt="PIMX PASS BOT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VEIL"><img src="assets/pimx-readme/btn-rel1.svg" height="46" alt="PIMX VEIL"/></a>
+</p>
 
-Run temp_email_generator.py and use its terminal menu to create inboxes or monitor saved accounts. Account tokens are stored locally in saved_emails_io.json and must remain private.
+<p align="center"><img src="assets/pimx-readme/16-credits.svg" width="100%" alt="credits &amp; licence"/></p>
 
-<a id="project-structure"></a>
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.svg" width="100%" alt="Part of the PIMX family"/></a></p>
 
-## 🗂️ Project structure
-
-| Path | Role |
-|---|---|
-| [`assets/`](assets/) | Brand/media/README assets |
-| [`temp_email_generator.py`](temp_email_generator.py) | Project entry/configuration file |
-
-<a id="commands-and-checks"></a>
-
-## 🧪 Commands and checks
-
-No automated test command is declared in a manifest. Verify behavior through a local example run.
-
-<a id="deployment"></a>
-
-## 🌍 Deployment
-
-Host a long-running bot process with environment secrets and private storage. Run a single polling instance. Check network access and dependency compatibility on the host.
-
-<a id="limitations"></a>
-
-## 📌 Limitations
-
-The implementation calls an internal provider endpoint that may change without notice. Temporary inbox delivery and code extraction are best effort. Saved account files and logs are excluded from Git.
-
-<a id="troubleshooting"></a>
-
-## 🛠️ Troubleshooting
-
-- Missing packages: install dependencies using the project’s package manager.
-- API/network failure: check the configured origin, provider and hosting bindings.
-- Old assets: rebuild when a build script exists, then clear the browser cache.
-
-<a id="contributing"></a>
-
-## 🤝 Contributing
-
-Create a focused branch, verify the affected behavior and explain the change clearly. Keep private data, build outputs and local databases out of commits.
-
-<a id="license"></a>
-
-## 📄 License
-
-No repository-level license file is included in this snapshot. Public visibility alone does not grant reuse rights; contact the repository owner for terms.
-
----
-
-Part of **PIMX** · Documentation in English and Persian.
-
----
-
-<div align="center">
-
-📬 **TEMP MAIL STUDIO** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.svg" height="52" alt="PIMX"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
